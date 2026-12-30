@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" width="1040" height="390">
+  <defs>
+    <radialGradient id="seedGlow" cx="18%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#D8B878" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#D8B878" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8B878" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#B89558" stop-opacity="0.35"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#B89558" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1040" height="390" rx="16" fill="#0D1016"/>
+  <rect width="1040" height="390" rx="16" fill="url(#seedGlow)"/>
+
+  <text x="520" y="40" text-anchor="middle" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="3" fill="#727C8E">道 生 一 · 一 生 二 · 二 生 三 · 三 生 万 物</text>
+
+  <!-- Stage 1 -->
+  <rect x="36" y="96" width="236" height="196" rx="14" fill="#151412" stroke="url(#goldEdge)" stroke-width="1.6"/>
+  <text x="154" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#B89558">元法则 · SKILL.md</text>
+  <text x="154" y="178" text-anchor="middle" font-family="'Songti SC', 'Hiragino Mincho ProN', 'Baskerville', 'Georgia', serif" font-size="32" font-weight="600" fill="#D8B878">道 · Tao</text>
+  <line x1="84" y1="204" x2="224" y2="204" stroke="#6F5832" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="154" y="232" text-anchor="middle" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2EDE4">种新种 · 洗旧土 · 结年轮</text>
+  <text x="154" y="258" text-anchor="middle" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A7B0C0">始终小得能握在手里</text>
+
+  <!-- Arrow 1 -->
+  <line x1="278" y1="194" x2="346" y2="194" stroke="#B89558" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="312" y="182" text-anchor="middle" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#727C8E">落入不同土壤</text>
+
+  <!-- Stage 2 -->
+  <rect x="354" y="84" width="268" height="220" rx="14" fill="#131720" stroke="#2A3142" stroke-width="1.3"/>
+  <text x="488" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#727C8E">工作区宪法 · AGENTS.md</text>
+  <text x="488" y="156" text-anchor="middle" font-family="'Songti SC', 'Hiragino Mincho ProN', 'Baskerville', 'Georgia', serif" font-size="25" font-weight="600" fill="#F2EDE4">一 · 工作区种子</text>
+  <line x1="382" y1="176" x2="594" y2="176" stroke="#252C3A" stroke-width="1"/>
+  <text x="384" y="208" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#F2EDE4">1. 基本原则与创作哲学</text>
+  <text x="384" y="236" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#F2EDE4">2. 具体而偏执的眼光</text>
+  <text x="384" y="264" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#F2EDE4">3. 真正不可让步的边界</text>
+
+  <!-- Branching Curves -->
+  <path d="M 626 194 C 674 194, 672 110, 722 110" fill="none" stroke="#B89558" stroke-width="1.3" marker-end="url(#arr)"/>
+  <path d="M 626 194 L 722 194" fill="none" stroke="#B89558" stroke-width="1.3" marker-end="url(#arr)"/>
+  <path d="M 626 194 C 674 194, 672 278, 722 278" fill="none" stroke="#B89558" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="642" y="183" width="64" height="22" rx="11" fill="#0D1016" stroke="#252C3A" stroke-width="0.9"/><text x="674" y="198" text-anchor="middle" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A7B0C0">自由涌现</text>
+
+  <!-- Stage 3 Label -->
+  <text x="867" y="68" text-anchor="middle" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#B89558">万物 · 题材画风流程各异，但形散神聚</text>
+
+  <!-- Stage 3 Cards -->
+  <rect x="730" y="78" width="274" height="66" rx="12" fill="#131720" stroke="#2A3142" stroke-width="1.1"/>
+  <circle cx="754" cy="111" r="4" fill="#D8B878"/>
+  <text x="770" y="106" font-family="'Songti SC', 'Hiragino Mincho ProN', 'Baskerville', 'Georgia', serif" font-size="16" font-weight="600" fill="#F2EDE4">叙事视频工坊</text>
+  <text x="770" y="128" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A7B0C0">奇闻 · 悬疑 · 独立视觉世界</text>
+
+  <rect x="730" y="161" width="274" height="66" rx="12" fill="#131720" stroke="#2A3142" stroke-width="1.1"/>
+  <circle cx="754" cy="194" r="4" fill="#D8B878"/>
+  <text x="770" y="189" font-family="'Songti SC', 'Hiragino Mincho ProN', 'Baskerville', 'Georgia', serif" font-size="16" font-weight="600" fill="#F2EDE4">游戏创作频道</text>
+  <text x="770" y="211" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A7B0C0">世界观 · 手感 · 独门品位</text>
+
+  <rect x="730" y="244" width="274" height="66" rx="12" fill="#131720" stroke="#2A3142" stroke-width="1.1"/>
+  <circle cx="754" cy="277" r="4" fill="#D8B878"/>
+  <text x="770" y="272" font-family="'Songti SC', 'Hiragino Mincho ProN', 'Baskerville', 'Georgia', serif" font-size="16" font-weight="600" fill="#F2EDE4">绘画 · 音乐 · 写作</text>
+  <text x="770" y="294" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A7B0C0">形式百变 · 同一双眼睛</text>
+
+  <text x="520" y="356" text-anchor="middle" font-family="'Songti SC', 'Hiragino Mincho ProN', 'Baskerville', 'Georgia', serif" font-style="italic" font-size="13" fill="#727C8E">不是画出严丝合缝的流水线图纸，而是建立让高阶模型自由涌现的创作引力场。</text>
+</svg>
