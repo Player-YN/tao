@@ -28,7 +28,7 @@
 > **Most AI rulebooks treat frontier models like assembly-line interns.**
 > Hand a high-tier model fifty procedural steps, pixel quotas, and banned-word lists, and it will dutifully optimize for checking fifty boxes—quietly surrendering the only thing that makes a film, game, illustration, song, or essay unforgettable.
 
-**Tao (道)** is an ultra-minimal [Agent Skill](./skills/tao/SKILL.md) built for the half of human craft that **cannot be trained with a verifiable reward function**. Instead of writing an assembly-line blueprint, Tao helps you plant, distill, and evolve a tiny, philosophy-first **workspace seed (`AGENTS.md`)**—passing down the creator's exact eye while giving frontier models full room to emerge.
+**Tao (道)** is an ultra-minimal [Agent Skill](./skills/tao/SKILL.md) built for the half of human craft that **cannot be trained with a verifiable reward function**. Instead of writing an assembly-line blueprint, Tao helps you plant, distill, and evolve a tiny, philosophy-first **workspace seed (`AGENTS.md`)**—passing down your exact eye while giving frontier models full room to emerge.
 
 ---
 
@@ -44,7 +44,7 @@
 
 > [!IMPORTANT]
 > **Know what belongs here—and what does not.**
-> Do **not** use Tao for production database guardrails, financial/security invariants, CI/CD release runbooks, or strict API contracts. Where mistakes are irreversible, use deterministic tools, types, tests, and permissions. Tao is dedicated purely to **creative works without an objective reward function**—where the only true judge is the creator's eye.
+> Do **not** use Tao for production database guardrails, financial/security invariants, CI/CD release runbooks, or strict API contracts. Where mistakes are irreversible, use deterministic tools, types, tests, and permissions. Tao is dedicated purely to **creative works without an objective reward function**—where the only true judge is your eye.
 
 ---
 
