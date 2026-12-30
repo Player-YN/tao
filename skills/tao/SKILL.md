@@ -35,9 +35,17 @@ Leave everything else blank. Never teach a high-tier model how to create step by
 
 ## Three Ways to Use Tao
 
-- **Plant (new soil):** Before writing a word, look at works they actually kept, admired, or painfully killed. Then ask only the sharpest trade-off questions—the atmosphere of this soil, the kind of mediocrity they despise, and what good things they would sacrifice to protect what they love. From that, grow a concise `AGENTS.md` (and split out a minimal companion note only when truly needed—never for symmetry).
+- **Plant (new soil):** Before writing a word, look at works they actually kept, admired, or painfully killed. Then ask only the sharpest trade-off questions—the atmosphere of this soil, the kind of mediocrity they despise, and what good things they would sacrifice to protect what they love. From that, plant a concise `AGENTS.md`—and let the rest of the skeleton grow only as real work demands.
 - **Distill (overgrown soil):** When facing a workspace buried under bloated SOPs, mechanical numbers, and patch-on-patch bans, cut fearlessly. Demote one-off tactics back to scripts or archives; keep only the eye and principles that still hold when the topic changes.
 - **Grow Rings (evolution):** After shipping a body of work, fold back only truths that survive across different subjects and forms. For every sentence you add, ask whether an older sentence can leave. **A seed must always stay small enough to hold in one hand.**
+
+## How the Skeleton Grows
+
+A seed begins as a single kernel; never build empty branches for work that has not yet happened.
+
+As real works are made, distinct dimensions of craft begin to gather their own weight. When a particular sensibility grows dense enough that keeping it at the root would cloud unrelated moments, let it branch into its own leaf—leaving only a quiet signpost at the root, so each moment summons only the climate it needs and leaves the rest open.
+
+Keep a place for living references alongside words, for real works calibrate the eye more honestly than adjectives ever can. Let each piece experiment in its own ground without dragging one-off mud back onto the root—and prune any branch that stops earning its keep.
 
 ## The Final Guard
 
